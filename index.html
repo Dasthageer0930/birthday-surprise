@@ -878,6 +878,7 @@ let answers = {};
 
 // ===== LOGIN =====
 function handleLogin() {
+  document.getElementById("bgMusic").play();
   const name = document.getElementById('loginName').value.trim().toLowerCase();
   const dob  = document.getElementById('loginDob').value;
   const pass = document.getElementById('loginPass').value.trim().toLowerCase();
@@ -1028,5 +1029,8 @@ document.addEventListener('keydown', e => {
   if (e.key === 'Enter' && currentPage === 1) handleLogin();
 });
 </script>
+<audio id="bgMusic" loop>
+    <source src="birthday.mp3.mpeg" type="audio/mpeg">
+</audio>
 </body>
 </html>
